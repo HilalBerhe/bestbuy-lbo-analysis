@@ -32,9 +32,8 @@ The base case produces a positive sponsor return, but the **8.4% IRR and 1.50x M
 
 The primary project files are:
 
-- [`Best Buy LBO.xlsx`](Best%20Buy%20LBO.xlsx) — complete Excel LBO model
-- [`LBO.pbix`](LBO.pbix) — Power BI dashboard
-
+* [`Best Buy LBO.xlsx`](Best%20Buy%20LBO.xlsx) — complete Excel LBO model
+* [`LBO.pbix`](LBO.pbix) — Power BI dashboard
 
 Supporting screenshots used in this README are included in the repository with the exact file names referenced below.
 
@@ -339,7 +338,7 @@ The Power BI portion of the project converts the core model outputs into a conci
 
 The dashboard file is:
 
-[`LBO(2).pbix`](LBO%282%29.pbix)
+[`LBO.pbix`](LBO.pbix)
 
 ---
 
@@ -461,22 +460,22 @@ This project demonstrates practical experience in:
 
 # Project Files
 
-| File                                                   | Description                                        |
-| ------------------------------------------------------ | -------------------------------------------------- |
-| [`Best Buy LBO(3).xlsx`](Best%20Buy%20LBO%283%29.xlsx) | Full Best Buy LBO Excel model                      |
-| [`LBO(2).pbix`](LBO%282%29.pbix)                       | Two-page Power BI dashboard                        |
-| `Cover Page - LBO.png`                                 | Excel cover page screenshot                        |
-| `Historicals - LBO.png`                                | Historical financial analysis screenshot           |
-| `Assumptions Part 1 - LBO.png`                         | Transaction and operating assumptions screenshot   |
-| `Assumptions Part 2 - LBO.png`                         | Debt and exit assumptions screenshot               |
-| `Sources and Uses - LBO.png`                           | Sources & Uses screenshot                          |
-| `Operating Forecast Part 1 - LBO.png`                  | Revenue and profitability forecast screenshot      |
-| `Operating Forecast Part 2 - LBO.png`                  | Cash flow drivers screenshot                       |
-| `Debt Schedule Part 1 - LBO.png`                       | Cash flow and debt paydown screenshot              |
-| `Debt Schedule Part 2 - LBO.png`                       | Debt balances and interest schedule screenshot     |
-| `Returns LBO.png`                                      | Returns analysis screenshot                        |
-| `Power Bi Part 1 - LBO.png`                            | Power BI operating and debt dashboard screenshot   |
-| `Power Bi Part 2 - LBO.png`                            | Power BI returns and leverage dashboard screenshot |
+| File                                         | Description                                        |
+| -------------------------------------------- | -------------------------------------------------- |
+| [`Best Buy LBO.xlsx`](Best%20Buy%20LBO.xlsx) | Full Best Buy LBO Excel model                      |
+| [`LBO.pbix`](LBO.pbix)                       | Two-page Power BI dashboard                        |
+| `Cover Page - LBO.png`                       | Excel cover page screenshot                        |
+| `Historicals - LBO.png`                      | Historical financial analysis screenshot           |
+| `Assumptions Part 1 - LBO.png`               | Transaction and operating assumptions screenshot   |
+| `Assumptions Part 2 - LBO.png`               | Debt and exit assumptions screenshot               |
+| `Sources and Uses - LBO.png`                 | Sources & Uses screenshot                          |
+| `Operating Forecast Part 1 - LBO.png`        | Revenue and profitability forecast screenshot      |
+| `Operating Forecast Part 2 - LBO.png`        | Cash flow drivers screenshot                       |
+| `Debt Schedule Part 1 - LBO.png`             | Cash flow and debt paydown screenshot              |
+| `Debt Schedule Part 2 - LBO.png`             | Debt balances and interest schedule screenshot     |
+| `Returns LBO.png`                            | Returns analysis screenshot                        |
+| `Power Bi Part 1 - LBO.png`                  | Power BI operating and debt dashboard screenshot   |
+| `Power Bi Part 2 - LBO.png`                  | Power BI returns and leverage dashboard screenshot |
 
 ---
 
