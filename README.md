@@ -32,8 +32,9 @@ The base case produces a positive sponsor return, but the **8.4% IRR and 1.50x M
 
 The primary project files are:
 
-* [`Best Buy LBO(3).xlsx`](Best%20Buy%20LBO%283%29.xlsx) — complete Excel LBO model
-* [`LBO(2).pbix`](LBO%282%29.pbix) — Power BI dashboard
+- [`Best Buy LBO.xlsx`](Best%20Buy%20LBO.xlsx) — complete Excel LBO model
+- [`LBO.pbix`](LBO.pbix) — Power BI dashboard
+
 
 Supporting screenshots used in this README are included in the repository with the exact file names referenced below.
 
